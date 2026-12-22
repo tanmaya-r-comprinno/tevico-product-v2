@@ -22,33 +22,6 @@
       "notes": []
     },
     {
-      "id": "page-timeline",
-      "name": "Two-week plan",
-      "flows": [
-        {
-          "id": "_",
-          "title": "Two-week plan",
-          "boards": [
-            {
-              "id": "Timeline",
-              "title": "Two-week plan",
-              "w": 1920,
-              "h": 1600,
-              "fill": false
-            },
-            {
-              "id": "PageSchedule",
-              "title": "Page-by-page schedule",
-              "w": 1920,
-              "h": 1984,
-              "fill": false
-            }
-          ]
-        }
-      ],
-      "notes": []
-    },
-    {
       "id": "page-auth",
       "name": "Login and sign-up",
       "flows": [
