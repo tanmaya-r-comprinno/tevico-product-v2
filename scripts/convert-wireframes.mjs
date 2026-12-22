@@ -15,8 +15,15 @@ const canvas = JSON.parse(fs.readFileSync(path.join(src, "canvas.json"), "utf8")
 const pages = canvas.pages ?? [];
 const firstPage = pages[0]?.id;
 const stem = (f) => f.replace(/\.dc\.html$/, "");
+// Planning pages left out of the site.
+const HIDDEN_PAGES = new Set(["page-overview", "page-features", "page-timeline"]);
 const available = new Set(
-  fs.readdirSync(src).filter((f) => f.endsWith(".dc.html") && canvas.boards[f]),
+  fs.readdirSync(src).filter(
+    (f) =>
+      f.endsWith(".dc.html") &&
+      canvas.boards[f] &&
+      !HIDDEN_PAGES.has(canvas.boards[f].page ?? firstPage),
+  ),
 );
 
 function convert(file) {
