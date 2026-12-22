@@ -1,5 +1,12 @@
-import { redirect } from "next/navigation";
+import WireframesLayout from "./wireframes/layout";
+import WireframesIndex from "./wireframes/page";
+
+export { metadata } from "./wireframes/page";
 
 export default function Root() {
-  redirect("/wireframes");
+  return (
+    <WireframesLayout>
+      <WireframesIndex />
+    </WireframesLayout>
+  );
 }
