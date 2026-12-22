@@ -2,54 +2,6 @@
   "title": "Tevico: access, roles and accounts",
   "pages": [
     {
-      "id": "page-overview",
-      "name": "Access overview",
-      "flows": [
-        {
-          "id": "title",
-          "title": "Tevico: access, roles and accounts",
-          "boards": [
-            {
-              "id": "Main",
-              "title": "1 · How access works",
-              "w": 1600,
-              "h": 1040,
-              "fill": false
-            },
-            {
-              "id": "Accounts",
-              "title": "2 · AWS accounts vs Tevico accounts",
-              "w": 1600,
-              "h": 1240,
-              "fill": false
-            },
-            {
-              "id": "Overview",
-              "title": "One page · Tevico access at a glance",
-              "w": 1920,
-              "h": 1776,
-              "fill": false
-            },
-            {
-              "id": "Roles",
-              "title": "3 · The seven roles",
-              "w": 1600,
-              "h": 1096,
-              "fill": false
-            },
-            {
-              "id": "Plans",
-              "title": "4 · Plans and what they unlock",
-              "w": 1600,
-              "h": 980,
-              "fill": false
-            }
-          ]
-        }
-      ],
-      "notes": []
-    },
-    {
       "id": "page-features",
       "name": "Feature listing",
       "flows": [
