@@ -1,0 +1,1547 @@
+{
+  "title": "Tevico: access, roles and accounts",
+  "pages": [
+    {
+      "id": "page-overview",
+      "name": "Access overview",
+      "flows": [
+        {
+          "id": "title",
+          "title": "Tevico: access, roles and accounts",
+          "boards": [
+            {
+              "id": "Main",
+              "title": "1 · How access works",
+              "w": 1600,
+              "h": 1040,
+              "fill": false
+            },
+            {
+              "id": "Accounts",
+              "title": "2 · AWS accounts vs Tevico accounts",
+              "w": 1600,
+              "h": 1240,
+              "fill": false
+            },
+            {
+              "id": "Overview",
+              "title": "One page · Tevico access at a glance",
+              "w": 1920,
+              "h": 1776,
+              "fill": false
+            },
+            {
+              "id": "Roles",
+              "title": "3 · The seven roles",
+              "w": 1600,
+              "h": 1096,
+              "fill": false
+            },
+            {
+              "id": "Plans",
+              "title": "4 · Plans and what they unlock",
+              "w": 1600,
+              "h": 980,
+              "fill": false
+            }
+          ]
+        }
+      ],
+      "notes": []
+    },
+    {
+      "id": "page-features",
+      "name": "Feature listing",
+      "flows": [
+        {
+          "id": "_",
+          "title": "Feature listing",
+          "boards": [
+            {
+              "id": "Features",
+              "title": "Feature listing",
+              "w": 2056,
+              "h": 1797,
+              "fill": false
+            }
+          ]
+        }
+      ],
+      "notes": []
+    },
+    {
+      "id": "page-timeline",
+      "name": "Two-week plan",
+      "flows": [
+        {
+          "id": "_",
+          "title": "Two-week plan",
+          "boards": [
+            {
+              "id": "Timeline",
+              "title": "Two-week plan",
+              "w": 1920,
+              "h": 1600,
+              "fill": false
+            },
+            {
+              "id": "PageSchedule",
+              "title": "Page-by-page schedule",
+              "w": 1920,
+              "h": 1984,
+              "fill": false
+            }
+          ]
+        }
+      ],
+      "notes": []
+    },
+    {
+      "id": "page-auth",
+      "name": "Login and sign-up",
+      "flows": [
+        {
+          "id": "auth-row-0",
+          "title": "Sign in",
+          "boards": [
+            {
+              "id": "Auth-Login",
+              "title": "1.1 Sign in",
+              "w": 1440,
+              "h": 900,
+              "fill": true
+            },
+            {
+              "id": "Auth-Login-Error",
+              "title": "1.2 Sign in: wrong password",
+              "w": 1440,
+              "h": 900,
+              "fill": true
+            },
+            {
+              "id": "Auth-MFA",
+              "title": "1.3 Two-step verification",
+              "w": 1440,
+              "h": 900,
+              "fill": true
+            },
+            {
+              "id": "Auth-MFA-Sent",
+              "title": "1.4 Code sent by text or email",
+              "w": 1440,
+              "h": 900,
+              "fill": true
+            },
+            {
+              "id": "Auth-MFA-Recovery",
+              "title": "1.5 Recovery code",
+              "w": 1440,
+              "h": 900,
+              "fill": true
+            },
+            {
+              "id": "Auth-Forgot",
+              "title": "1.6 Forgot password",
+              "w": 1440,
+              "h": 900,
+              "fill": true
+            },
+            {
+              "id": "Auth-Forgot-Sent",
+              "title": "1.7 Reset link sent",
+              "w": 1440,
+              "h": 900,
+              "fill": true
+            },
+            {
+              "id": "Auth-New-Password",
+              "title": "1.8 Set new password",
+              "w": 1440,
+              "h": 900,
+              "fill": true
+            },
+            {
+              "id": "Auth-Session-Expired",
+              "title": "1.9 Session expired",
+              "w": 1440,
+              "h": 900,
+              "fill": true
+            },
+            {
+              "id": "Auth-Link-Expired",
+              "title": "1.10 Link expired (15 minutes)",
+              "w": 1440,
+              "h": 900,
+              "fill": true
+            },
+            {
+              "id": "Auth-Signed-Out-Removed",
+              "title": "1.11 Signed out: access removed",
+              "w": 1440,
+              "h": 900,
+              "fill": true
+            }
+          ]
+        },
+        {
+          "id": "auth-row-1300",
+          "title": "Sign up from the login page → Collaborator",
+          "boards": [
+            {
+              "id": "Auth-Signup-Email",
+              "title": "2.1 Create account (email)",
+              "w": 1440,
+              "h": 900,
+              "fill": true
+            },
+            {
+              "id": "Auth-Signup-Verify",
+              "title": "2.2 Verify email",
+              "w": 1440,
+              "h": 900,
+              "fill": true
+            },
+            {
+              "id": "Auth-Personalize",
+              "title": "2.3 Personalize with Tevi Insights",
+              "w": 1440,
+              "h": 900,
+              "fill": true
+            },
+            {
+              "id": "Auth-Signup-Email-Taken",
+              "title": "2.4 Email already registered",
+              "w": 1440,
+              "h": 900,
+              "fill": true
+            }
+          ]
+        },
+        {
+          "id": "auth-row-2600",
+          "title": "Sign up from AWS Marketplace → Basic",
+          "boards": [
+            {
+              "id": "Auth-Marketplace",
+              "title": "3.1 Start: work email",
+              "w": 1440,
+              "h": 900,
+              "fill": true
+            },
+            {
+              "id": "Auth-Marketplace-Details",
+              "title": "3.2 New to Tevico: your details",
+              "w": 1440,
+              "h": 900,
+              "fill": true
+            },
+            {
+              "id": "Auth-Marketplace-Existing",
+              "title": "3.3 Already on Tevico: password",
+              "w": 1440,
+              "h": 900,
+              "fill": true
+            },
+            {
+              "id": "Auth-Marketplace-Connect",
+              "title": "3.4 Connect AWS",
+              "w": 1440,
+              "h": 900,
+              "fill": true
+            },
+            {
+              "id": "Auth-Marketplace-Waiting",
+              "title": "3.5 Waiting for AWS",
+              "w": 1440,
+              "h": 900,
+              "fill": true
+            },
+            {
+              "id": "Auth-Marketplace-Complete",
+              "title": "3.6 Stack ready (auto-detected)",
+              "w": 1440,
+              "h": 900,
+              "fill": true
+            },
+            {
+              "id": "Auth-Marketplace-Failed",
+              "title": "3.7 Stack failed",
+              "w": 1440,
+              "h": 900,
+              "fill": true
+            },
+            {
+              "id": "Auth-Marketplace-Ready",
+              "title": "3.8 Activate (new accounts)",
+              "w": 1440,
+              "h": 900,
+              "fill": true
+            },
+            {
+              "id": "Auth-Marketplace-Password",
+              "title": "3.9 Set password",
+              "w": 1440,
+              "h": 900,
+              "fill": true
+            },
+            {
+              "id": "Auth-Marketplace-SignIn",
+              "title": "3.10 First sign-in",
+              "w": 1440,
+              "h": 900,
+              "fill": true
+            }
+          ]
+        },
+        {
+          "id": "auth-row-3900",
+          "title": "After sign-in: turn on two-step verification",
+          "boards": [
+            {
+              "id": "Auth-MFA-Prompt",
+              "title": "4.1 Suggest two-step verification",
+              "w": 1440,
+              "h": 900,
+              "fill": true
+            },
+            {
+              "id": "Auth-MFA-Required",
+              "title": "4.2 Required by an account",
+              "w": 1440,
+              "h": 900,
+              "fill": true
+            },
+            {
+              "id": "Auth-MFA-Verify-Email",
+              "title": "4.3 Confirm it’s you (email)",
+              "w": 1440,
+              "h": 900,
+              "fill": true
+            },
+            {
+              "id": "Auth-MFA-Setup",
+              "title": "4.4 Scan the code",
+              "w": 1440,
+              "h": 900,
+              "fill": true
+            },
+            {
+              "id": "Auth-MFA-Codes",
+              "title": "4.5 Save recovery codes",
+              "w": 1440,
+              "h": 900,
+              "fill": true
+            },
+            {
+              "id": "Auth-MFA-Codes-Saved",
+              "title": "4.6 Codes saved",
+              "w": 1440,
+              "h": 900,
+              "fill": true
+            },
+            {
+              "id": "Auth-MFA-Done",
+              "title": "4.7 On, no phone yet",
+              "w": 1440,
+              "h": 900,
+              "fill": true
+            },
+            {
+              "id": "Auth-MFA-Phone-Add",
+              "title": "4.8 Add a phone number",
+              "w": 1440,
+              "h": 900,
+              "fill": true
+            },
+            {
+              "id": "Auth-MFA-Phone-Verify",
+              "title": "4.9 Verify the phone",
+              "w": 1440,
+              "h": 900,
+              "fill": true
+            },
+            {
+              "id": "Auth-MFA-Done-Phone",
+              "title": "4.10 On, phone added",
+              "w": 1440,
+              "h": 900,
+              "fill": true
+            }
+          ]
+        },
+        {
+          "id": "auth-row-5200",
+          "title": "Invites: two different emails",
+          "boards": [
+            {
+              "id": "Auth-Invite-Email",
+              "title": "5.1 Invite a friend: email",
+              "w": 1440,
+              "h": 900,
+              "fill": true
+            },
+            {
+              "id": "Auth-Invite-Join",
+              "title": "5.2 Invite a friend: set a password (Collaborator)",
+              "w": 1440,
+              "h": 900,
+              "fill": true
+            },
+            {
+              "id": "Auth-Access-Email",
+              "title": "5.3 Access granted: email",
+              "w": 1440,
+              "h": 900,
+              "fill": true
+            },
+            {
+              "id": "Auth-Access-Removed-Email",
+              "title": "5.4 Access removed: email",
+              "w": 1440,
+              "h": 900,
+              "fill": true
+            }
+          ]
+        }
+      ],
+      "notes": [
+        "Rules confirmed (Dec 15)\n\n• No lockout after failed sign-ins.\n• At sign-in, people can pick a text-message or email code (1.3). Codes and links can be resent with no limit.\n• Links (reset, verify, activate) last 15 minutes; after that, 1.10.\n• Forgot password shows ‘sent’ for any email, so nobody can check who has an account.\n• Email already registered: 2.4.\n• Google sign-in merges with an email account automatically.\n• Text-message codes work in every country.\n• Recovery codes: people can get new ones (Settings › Sign-in and security). When all 8 are used, nothing else happens.\n• Marketplace with an existing Tevico login: the AWS account is attached and the plan moves Collaborator → Basic (3.3). With no stack, they stay on Collaborator (3.7).",
+        "1.9 is the 15-minute inactivity sign-out, not part of onboarding. The sign-in people see after Marketplace onboarding is 3.10.",
+        "How people get here: “Create an account” on the sign-in page (1.1). This is today’s sign-up and stays the only sign-up on Tevico itself.",
+        "How people get here: AWS Marketplace › Tevico › Subscribe › Set up your account. 3.1 asks only for the email. If it’s new, 3.2 collects details and the flow ends with activation (3.8–3.10). If it already has a Tevico login, 3.3 asks for the password, and after the stack is ready they go straight to Home with no activation.",
+        "4.1 shows once after sign-in when two-step verification is off. 4.2 replaces it when the account being opened enforces MFA. Setup starts with an email check (4.3), as today. Recovery codes are not auto-downloaded: Continue stays off until Download or Copy all is used (4.5 → 4.6).",
+        "5.2 is only for Invite a Friend. Invite User doesn’t use a sign-up screen: access is granted at once, and on their next sign-in people land in their own account, with the new one in their account list (switcher). They are not switched automatically.",
+        "Two flows. 5.1–5.2 Invite a Friend (Home): someone not on Tevico gets a “try Tevico” email and signs up on the Collaborator plan. 5.3 Invite User (Users page): someone already on Tevico gets access the moment the admin clicks Invite; the email only tells them. Invites don’t expire.",
+        "When an admin removes someone (Users › Delete User): the account disappears from their account list, they get an email (5.4) and a notice in Updates. If they’re signed in at the time, they’re signed out and see 1.11."
+      ]
+    },
+    {
+      "id": "page-frame",
+      "name": "App frame: sidebar and header",
+      "flows": [
+        {
+          "id": "frame-row-0",
+          "title": "Navigation and header (Premium, Root Admin)",
+          "boards": [
+            {
+              "id": "Frame-Premium",
+              "title": "1.1 Default, menu collapsed",
+              "w": 1440,
+              "h": 900,
+              "fill": true
+            },
+            {
+              "id": "Frame-Expanded",
+              "title": "1.2 Menu open",
+              "w": 1440,
+              "h": 900,
+              "fill": true
+            },
+            {
+              "id": "Frame-Accounts",
+              "title": "1.3 Switch account (side panel)",
+              "w": 1440,
+              "h": 900,
+              "fill": true
+            },
+            {
+              "id": "Frame-Profile",
+              "title": "1.4 Profile menu",
+              "w": 1440,
+              "h": 900,
+              "fill": true
+            }
+          ]
+        },
+        {
+          "id": "frame-row-1",
+          "title": "How the frame changes by plan and role",
+          "boards": [
+            {
+              "id": "Frame-Basic",
+              "title": "2.1 Basic plan",
+              "w": 1440,
+              "h": 900,
+              "fill": true
+            },
+            {
+              "id": "Frame-Collaborator",
+              "title": "2.2 Collaborator",
+              "w": 1440,
+              "h": 900,
+              "fill": true
+            },
+            {
+              "id": "Frame-Role",
+              "title": "2.3 Operations Admin",
+              "w": 1440,
+              "h": 900,
+              "fill": true
+            }
+          ]
+        },
+        {
+          "id": "frame-row-2",
+          "title": "Notifications: what the bell holds",
+          "boards": [
+            {
+              "id": "Frame-Attention",
+              "title": "3.1 Needs action",
+              "w": 1440,
+              "h": 900,
+              "fill": true
+            },
+            {
+              "id": "Frame-Attention-Updates",
+              "title": "3.2 Updates",
+              "w": 1440,
+              "h": 900,
+              "fill": true
+            },
+            {
+              "id": "Frame-Attention-Clear",
+              "title": "3.3 All clear",
+              "w": 1440,
+              "h": 900,
+              "fill": true
+            },
+            {
+              "id": "Frame-Attention-ReadOnly",
+              "title": "3.4 Read-only Admin",
+              "w": 1440,
+              "h": 900,
+              "fill": true
+            }
+          ]
+        },
+        {
+          "id": "frame-row-3",
+          "title": "Account switcher: more states",
+          "boards": [
+            {
+              "id": "Frame-Switch-Filter",
+              "title": "4.1 Filter applied",
+              "w": 1440,
+              "h": 900,
+              "fill": true
+            },
+            {
+              "id": "Frame-Switch-Empty",
+              "title": "4.2 Search, no results",
+              "w": 1440,
+              "h": 900,
+              "fill": true
+            },
+            {
+              "id": "Frame-Switch-Loading",
+              "title": "4.3 Switching",
+              "w": 1440,
+              "h": 900,
+              "fill": true
+            }
+          ]
+        },
+        {
+          "id": "frame-row-4",
+          "title": "Ask Tevi Insights (opens from the header)",
+          "boards": [
+            {
+              "id": "Frame-Tevi-Start",
+              "title": "5.1 Start, with page context",
+              "w": 1440,
+              "h": 900,
+              "fill": true
+            },
+            {
+              "id": "Frame-Tevi-Working",
+              "title": "5.2 Working, steps shown",
+              "w": 1440,
+              "h": 900,
+              "fill": true
+            },
+            {
+              "id": "Frame-Tevi-Answer",
+              "title": "5.3 Answer and next step",
+              "w": 1440,
+              "h": 900,
+              "fill": true
+            },
+            {
+              "id": "Frame-Tevi-Locked",
+              "title": "5.4 Basic: what Tevi Insights found, blurred",
+              "w": 1440,
+              "h": 900,
+              "fill": true
+            }
+          ]
+        },
+        {
+          "id": "frame-row-5",
+          "title": "Invite a friend (profile menu)",
+          "boards": [
+            {
+              "id": "Frame-Invite",
+              "title": "6.1 Invite",
+              "w": 1440,
+              "h": 900,
+              "fill": true
+            },
+            {
+              "id": "Frame-Invite-Error",
+              "title": "6.2 Already on Tevico",
+              "w": 1440,
+              "h": 900,
+              "fill": true
+            },
+            {
+              "id": "Frame-Invite-Sent",
+              "title": "6.3 Sent",
+              "w": 1440,
+              "h": 900,
+              "fill": true
+            }
+          ]
+        },
+        {
+          "id": "frame-row-6",
+          "title": "Account settings (profile menu)",
+          "boards": [
+            {
+              "id": "Frame-Settings-Profile",
+              "title": "7.1 Profile",
+              "w": 1440,
+              "h": 900,
+              "fill": true
+            },
+            {
+              "id": "Frame-Settings-Security",
+              "title": "7.2 Sign-in and security",
+              "w": 1440,
+              "h": 900,
+              "fill": true
+            },
+            {
+              "id": "Frame-Settings-Notify",
+              "title": "7.3 Notifications",
+              "w": 1440,
+              "h": 900,
+              "fill": true
+            },
+            {
+              "id": "Frame-Settings-General",
+              "title": "7.4 General (Root Admin)",
+              "w": 1440,
+              "h": 1280,
+              "fill": true
+            },
+            {
+              "id": "Frame-Settings-Plan",
+              "title": "7.5 Plan (Root Admin only)",
+              "w": 1440,
+              "h": 900,
+              "fill": true
+            },
+            {
+              "id": "Frame-Settings-Integrations",
+              "title": "7.6 Integrations (Root Admin only)",
+              "w": 1440,
+              "h": 900,
+              "fill": true
+            },
+            {
+              "id": "Frame-Settings-Role",
+              "title": "7.7 General, every other role (read-only)",
+              "w": 1440,
+              "h": 900,
+              "fill": true
+            }
+          ]
+        },
+        {
+          "id": "frame-row-transfer",
+          "title": "Transfer Root Admin (Settings › General)",
+          "boards": [
+            {
+              "id": "Frame-Transfer",
+              "title": "8.1 Enter the new Root Admin’s email",
+              "w": 1440,
+              "h": 900,
+              "fill": true
+            },
+            {
+              "id": "Frame-Transfer-Confirm",
+              "title": "8.2 Confirm the transfer",
+              "w": 1440,
+              "h": 900,
+              "fill": true
+            },
+            {
+              "id": "Frame-Transfer-Done",
+              "title": "8.3 Transferred: old Root Admin loses access",
+              "w": 1440,
+              "h": 900,
+              "fill": true
+            }
+          ]
+        }
+      ],
+      "notes": [
+        "Why the sidebar looks like this\n\n• Cost, Security, Inventory and Reliability were tabs inside Dashboard. They are now top-level items, so the screens people use daily are one click away.\n• Home becomes the Tevi Insights briefing, not a tab of charts.\n• The rail is 56px and collapsed by default, like Command Center. The Tevico mark opens the 240px menu with group labels.\n• Users, Organization and Support sit at the bottom with the profile, away from daily work.",
+        "Why the header looks like this\n\n• The account switcher opens a side panel (1.3) with search, plan filters and recent accounts. Each account shows role and plan, because those decide what each person sees.\n• 'Ask Tevi Insights' is always in reach. It explains and suggests; actions stay in Command Center.\n• The bell holds things to act on and updates (row 3). Findings live in the Home briefing so they don't compete.",
+        "Hide, lock, read-only\n\n• Plan limits show as a lock icon. Hover says which plan unlocks it, so labels never wrap.\n• Role limits hide the item, because asking an admin is the only fix.\n• Collaborator gets a 'Connect AWS' button in the header as the main next step.",
+        "Sidebar open or collapsed\n\nDepends on screen width:\n• 1440px and wider: menu open (240px) by default.\n• 1024 to 1439px: collapsed rail (56px), opens over the page.\n• Under 1024px: rail hidden behind a menu button.\nPeople can override it, and we remember the choice (setting in 7.1).",
+        "What the bell now holds\n\nNeeds action: setup problems, failed scans, plan ending. Each item has one main button.\nUpdates: Tevi Insights 24-hour analysis ready, reports ready, access given or removed, scans finished.\nStill out: cost and security findings. Those stay in the Home briefing.\nWho sees what: an admin sees an action item only if they can do that action. Generic notices, like 'Premium ends', go to every admin; those who can't act see who can (3.4).\n\nAccess removed also sends an email (Login and sign-up, 5.4).\n\nOpen: which of the others also go by email?",
+        "Tevi Insights panel\n\n• Docks on the right so the page stays visible. It knows which page, account and date range you are on (the chip in the box).\n• It shows its steps while it works, and says it is read-only.\n• Answers end with one next step. Fixes open in Command Center; 'Show in Cost' keeps you in Tevico.\n• Every answer says what data it used and when.\n• Premium only. On Basic and Collaborator the header button shows a lock. It opens what Tevi Insights already found for that account, with the details blurred (5.4).\n\nBasic Home (to design with Home): setup status, features set up or not yet, connections, and what Premium adds, instead of the briefing.",
+        "Invite a friend\n\n• Says plainly that it gives no access to your accounts. That is the job of Users › Invite user.\n• If an email already uses Tevico, we point to Invite user instead of sending a useless invite.\n• 'Preview the email' opens the email designed in Login and sign-up (5.1).\n• No limit on friend invites; they only invite people to try Tevico.\n• Adding people to an account (Users › Invite user) has a limit per plan: Collaborator 3, Basic 10, Premium 100. To design with the Users page.",
+        "Account settings\n\nTwo groups. 'You' is the same for everyone: Profile, Sign-in and security, Notifications. The account group depends on role:\n• Root Admin: General, Plan, Integrations, Close account.\n• Everyone else, Secondary Admin included: General only, read-only (7.7).\nNew sub-pages slot into either group without changing the layout.\n\nIntegrations (7.6) offers the same 13 connectors as Command Center, in the same layout. Connections are separate: connecting Slack in Command Center does not connect it in Tevico.\n\nGeneral (7.4) holds the account name, the AWS connection and the Root Admin transfer. Two-step is set per person on Users.\n\nStill to design: Close account.",
+        "Transfer Root Admin\n\n• Started from Settings › General, Root Admin only.\n• Enter any email; if the person isn’t on Tevico, they get an email to create an account.\n• One confirm step spells out what changes.\n• The old Root Admin loses all access right away and is signed out of the account; both get an email."
+      ]
+    },
+    {
+      "id": "page-users",
+      "name": "Users",
+      "flows": [
+        {
+          "id": "users-row-0",
+          "title": "Users: Root Admin, Premium",
+          "boards": [
+            {
+              "id": "Users-List",
+              "title": "1.1 People in this account",
+              "w": 1440,
+              "h": 900,
+              "fill": true
+            },
+            {
+              "id": "Users-Invite",
+              "title": "1.2 Invite: role and Enforce MFA per person",
+              "w": 1440,
+              "h": 900,
+              "fill": true
+            },
+            {
+              "id": "Users-Invite-Role",
+              "title": "1.3 Change one person’s role (Secondary Admin inviting)",
+              "w": 1440,
+              "h": 900,
+              "fill": true
+            },
+            {
+              "id": "Users-Invite-Errors",
+              "title": "1.4 Invite with problems",
+              "w": 1440,
+              "h": 900,
+              "fill": true
+            },
+            {
+              "id": "Users-Invite-Limit",
+              "title": "1.5 Invite over the limit",
+              "w": 1440,
+              "h": 900,
+              "fill": true
+            },
+            {
+              "id": "Users-Limit",
+              "title": "1.6 Limit reached on Basic: who is waiting",
+              "w": 1440,
+              "h": 900,
+              "fill": true
+            },
+            {
+              "id": "Users-Role",
+              "title": "1.7 Change role later",
+              "w": 1440,
+              "h": 900,
+              "fill": true
+            },
+            {
+              "id": "Users-Remove",
+              "title": "1.8 Remove access",
+              "w": 1440,
+              "h": 900,
+              "fill": true
+            }
+          ]
+        },
+        {
+          "id": "users-row-1",
+          "title": "Other roles, leaving, and the invite email",
+          "boards": [
+            {
+              "id": "Users-Secondary",
+              "title": "2.1 Secondary Admin view",
+              "w": 1440,
+              "h": 900,
+              "fill": true
+            },
+            {
+              "id": "Users-ReadOnly",
+              "title": "2.2 Read-only Admin view",
+              "w": 1440,
+              "h": 900,
+              "fill": true
+            },
+            {
+              "id": "Users-Leave-Request",
+              "title": "2.3 Ask to leave (from the account switcher)",
+              "w": 1440,
+              "h": 900,
+              "fill": true
+            },
+            {
+              "id": "Users-Invite-Email",
+              "title": "2.4 Invite email: new to Tevico",
+              "w": 1440,
+              "h": 900,
+              "fill": true
+            },
+            {
+              "id": "Users-Leave-Declined",
+              "title": "2.5 Leave request declined (notice)",
+              "w": 1440,
+              "h": 900,
+              "fill": true
+            },
+            {
+              "id": "Users-MFA-Blocked",
+              "title": "2.6 Can’t open: MFA not enforced",
+              "w": 1440,
+              "h": 900,
+              "fill": true
+            }
+          ]
+        },
+        {
+          "id": "users-row-2",
+          "title": "More states",
+          "boards": [
+            {
+              "id": "Users-Empty",
+              "title": "3.1 Only you in the account",
+              "w": 1440,
+              "h": 900,
+              "fill": true
+            },
+            {
+              "id": "Users-No-Results",
+              "title": "3.2 Search or filter, no results",
+              "w": 1440,
+              "h": 900,
+              "fill": true
+            },
+            {
+              "id": "Users-Invite-Linked",
+              "title": "3.3 Invite to a linked account (Organization)",
+              "w": 1440,
+              "h": 900,
+              "fill": true
+            },
+            {
+              "id": "Users-Leave-Entry",
+              "title": "3.4 Ask to leave, from the account switcher",
+              "w": 1440,
+              "h": 900,
+              "fill": true
+            }
+          ]
+        }
+      ],
+      "notes": [
+        "How Users works\n\n• One role per email in each account. The Root Admin can change roles later (1.7); changes apply right away and the person gets an email.\n• Only the Root Admin can change roles or remove people. A Secondary Admin can invite people (choosing their role, except Secondary Admin) and enforce MFA, but can’t change roles or remove anyone (2.1). A Read-only Admin only sees the list (2.2).\n• Invite takes several emails at once. Each email gets the default role; any person’s role can be changed before sending (1.2–1.3). Problem emails are skipped (1.4). If the list is bigger than the places left, Invite waits until it fits (1.5).\n• Access starts right away. People new to Tevico get the email in 2.4 and land in their account once they sign up.\n• Linked accounts in an Organization are invited one by one: in an Organization, the invite starts with an Account picker (3.3). Payer access doesn’t include linked accounts.\n• Everyone counts toward the limit, Root Admin included: Collaborator 3, Basic 10, Premium 100. Invites to people not yet on Tevico count right away. At the limit, Invite locks and the page lists the people still waiting for a place, with an upgrade to add them (1.6).\n• MFA is enforced per person: in the invite (1.2) and later with the switch in the list. If an invitee already uses MFA on Tevico, Enforce MFA turns on by itself and stays locked; without it they can’t open the account (2.6 shows that message for older invites). The account-wide switch in Settings › General is gone.\n• People can ask to leave a shared account from the account switcher (3.4 → 2.3). The Root Admin approves or keeps them from the banner in 1.1. If kept, the person gets a notice in Updates (2.5).\n• Library Developer and Library Viewer stay in the role list on Basic too."
+      ]
+    },
+    {
+      "id": "page-programs",
+      "name": "AWS Programs",
+      "flows": [
+        {
+          "id": "prog-row-0",
+          "title": "Browse programs (Premium, Root Admin)",
+          "boards": [
+            {
+              "id": "Programs-List",
+              "title": "1.1 Top picks and all programs by AWS team",
+              "w": 1440,
+              "h": 1800,
+              "fill": true
+            },
+            {
+              "id": "Programs-Filtered",
+              "title": "1.2 Filtered by team and ‘Ideal for’",
+              "w": 1440,
+              "h": 900,
+              "fill": true
+            },
+            {
+              "id": "Programs-Locked",
+              "title": "1.3 Basic: browse, with what Premium unlocks",
+              "w": 1440,
+              "h": 1200,
+              "fill": true
+            },
+            {
+              "id": "Programs-NoAccess",
+              "title": "1.4 Other roles: no access",
+              "w": 1440,
+              "h": 900,
+              "fill": true
+            },
+            {
+              "id": "Programs-Detail-Basic",
+              "title": "1.5 Basic: program page",
+              "w": 1440,
+              "h": 920,
+              "fill": true
+            },
+            {
+              "id": "Programs-Collab",
+              "title": "1.6 Collaborator: connect AWS to see your fit",
+              "w": 1440,
+              "h": 1100,
+              "fill": true
+            }
+          ]
+        },
+        {
+          "id": "prog-row-1",
+          "title": "Program, request and tracking",
+          "boards": [
+            {
+              "id": "Programs-Detail",
+              "title": "2.1 Program details",
+              "w": 1440,
+              "h": 900,
+              "fill": true
+            },
+            {
+              "id": "Programs-Request",
+              "title": "2.2 Check eligibility (filled in for you)",
+              "w": 1440,
+              "h": 900,
+              "fill": true
+            },
+            {
+              "id": "Programs-Sent",
+              "title": "2.3 Request sent",
+              "w": 1440,
+              "h": 900,
+              "fill": true
+            },
+            {
+              "id": "Programs-Requests",
+              "title": "2.4 My requests",
+              "w": 1440,
+              "h": 900,
+              "fill": true
+            },
+            {
+              "id": "Programs-Request-Detail",
+              "title": "2.5 Request details and updates",
+              "w": 1440,
+              "h": 900,
+              "fill": true
+            }
+          ]
+        },
+        {
+          "id": "prog-row-2",
+          "title": "More states",
+          "boards": [
+            {
+              "id": "Programs-Requests-Empty",
+              "title": "3.1 My requests: none yet",
+              "w": 1440,
+              "h": 900,
+              "fill": true
+            },
+            {
+              "id": "Programs-No-Results",
+              "title": "3.2 Search: no program matches",
+              "w": 1440,
+              "h": 900,
+              "fill": true
+            },
+            {
+              "id": "Programs-Why",
+              "title": "3.3 Why these picks",
+              "w": 1440,
+              "h": 900,
+              "fill": true
+            },
+            {
+              "id": "Programs-Not-Eligible",
+              "title": "3.4 Request details: not eligible",
+              "w": 1440,
+              "h": 900,
+              "fill": true
+            }
+          ]
+        }
+      ],
+      "notes": [
+        "Basic → Premium rule\n\nNo plain upgrade banners. Basic users see the real feature with their own data, with the Premium part visible but held back: names shown, reasons blurred, buttons that say what they unlock. Used here, in Support (2.2), Tevi Insights (App frame 5.4) and Users (1.6), and to follow on every Basic screen.",
+        "How AWS Programs works\n\n• Premium plan, Root Admin only. Other roles don’t see it in the menu; if they open a link, they see 1.4.\n• Basic: no wall. They browse every program, but Tevi Insights’ picks show only the names, with the reasons blurred; ‘Check eligibility’ and My requests are locked. The program page shows a blurred Tevi Insights read on their fit (1.3, 1.5).\n• Top picks for you: Tevi Insights suggests up to 3 programs from the account’s last 90 days, each with a one-line reason. Suggestion only.\n• All 11 programs below, grouped by AWS team: Startups, Migration, Partner-funded (POC and WAFR, both paid from AWS partner funding), Public Sector, Sustainability. Search and filters for team and ‘Ideal for’.\n• Check eligibility opens a short form filled from the profile; only phone, industry and headquarters are left (2.2).\n• Requests are tracked: Sent → In review → Eligible or Not eligible, with Comprinno’s updates (2.4, 2.5). Status also shows on the program card."
+      ]
+    },
+    {
+      "id": "page-support",
+      "name": "Support",
+      "flows": [
+        {
+          "id": "sup-row-0",
+          "title": "Support home",
+          "boards": [
+            {
+              "id": "Support-List",
+              "title": "1.1 Tickets, with how it works",
+              "w": 1440,
+              "h": 900,
+              "fill": true
+            },
+            {
+              "id": "Support-Empty",
+              "title": "1.2 No tickets yet",
+              "w": 1440,
+              "h": 900,
+              "fill": true
+            },
+            {
+              "id": "Support-No-Results",
+              "title": "1.3 Search, no results",
+              "w": 1440,
+              "h": 900,
+              "fill": true
+            }
+          ]
+        },
+        {
+          "id": "sup-row-1",
+          "title": "Raise a ticket",
+          "boards": [
+            {
+              "id": "Support-New",
+              "title": "2.1 Raise a ticket, with Tevi Insights (Premium)",
+              "w": 1440,
+              "h": 1140,
+              "fill": true
+            },
+            {
+              "id": "Support-New-Basic",
+              "title": "2.2 Raise a ticket on Basic: Tevi Insights’ answer is blurred",
+              "w": 1440,
+              "h": 1140,
+              "fill": true
+            },
+            {
+              "id": "Support-Raised",
+              "title": "2.3 Ticket raised",
+              "w": 1440,
+              "h": 900,
+              "fill": true
+            }
+          ]
+        },
+        {
+          "id": "sup-row-2",
+          "title": "Follow a ticket",
+          "boards": [
+            {
+              "id": "Support-Ticket",
+              "title": "3.1 Waiting on you: reply",
+              "w": 1440,
+              "h": 900,
+              "fill": true
+            },
+            {
+              "id": "Support-Resolved",
+              "title": "3.2 Resolved: confirm or reopen",
+              "w": 1440,
+              "h": 900,
+              "fill": true
+            },
+            {
+              "id": "Support-Closed",
+              "title": "3.3 Closed: reopen or raise new",
+              "w": 1440,
+              "h": 1000,
+              "fill": true
+            },
+            {
+              "id": "Support-Reopened",
+              "title": "3.4 Reopened",
+              "w": 1440,
+              "h": 1100,
+              "fill": true
+            }
+          ]
+        }
+      ],
+      "notes": [
+        "Back links, everywhere\n\nSub-pages start with a breadcrumb: the parent page in grey, a slash, then the current page. The parent underlines on hover and takes you back. Used in Support, AWS Programs and their sub-pages.",
+        "How Support works\n\n• Anyone with access can raise a ticket, on any plan. Everyone in the account sees all of its tickets.\n• Tickets go to Comprinno’s dev team, who reply in Tevico; people get an email too.\n• ‘How it works’ stays as a slim strip above the tickets (1.1) and as the main content when there are none (1.2).\n• The form has summary, category, priority, description and screenshots. The account, the page you came from and your role are added for you.\n• On Premium, Tevi Insights suggests an answer while you type (2.1). On Basic, it shows it found an answer but blurs it (2.2). You can still raise the ticket.\n• Statuses: Open → In progress → Waiting on you → Resolved → Closed. ‘Waiting on you’ is highlighted and its action reads Reply.\n• When resolved, the person who raised it confirms and closes it, or reopens it (3.2).\n• Comprinno replies within 1 working day (confirmed).\n• Jira provision: when a ticket is synced, its Jira issue shows in Details with a link (3.1, 3.2); status and replies stay in step."
+      ]
+    },
+    {
+      "id": "page-org",
+      "name": "Organization",
+      "flows": [
+        {
+          "id": "org-row-0",
+          "title": "Member accounts",
+          "boards": [
+            {
+              "id": "Org-List",
+              "title": "1.1 Member accounts",
+              "w": 1440,
+              "h": 900,
+              "fill": true
+            },
+            {
+              "id": "Org-Select",
+              "title": "1.2 Select to onboard (bulk)",
+              "w": 1440,
+              "h": 960,
+              "fill": true
+            },
+            {
+              "id": "Org-Link",
+              "title": "1.3 Onboard member accounts",
+              "w": 1440,
+              "h": 900,
+              "fill": true
+            },
+            {
+              "id": "Org-Waiting",
+              "title": "1.4 Waiting for stacks",
+              "w": 1440,
+              "h": 900,
+              "fill": true
+            }
+          ]
+        },
+        {
+          "id": "org-row-1",
+          "title": "One member",
+          "boards": [
+            {
+              "id": "Org-Member",
+              "title": "2.1 Not onboarded: what you’re missing",
+              "w": 1440,
+              "h": 900,
+              "fill": true
+            },
+            {
+              "id": "Org-Failed",
+              "title": "2.2 Onboarding failed",
+              "w": 1440,
+              "h": 900,
+              "fill": true
+            },
+            {
+              "id": "Org-Unlink",
+              "title": "2.3 Offboard",
+              "w": 1440,
+              "h": 900,
+              "fill": true
+            },
+            {
+              "id": "Org-Member-Onboarded",
+              "title": "2.4 Onboarded member",
+              "w": 1440,
+              "h": 900,
+              "fill": true
+            }
+          ]
+        },
+        {
+          "id": "org-row-2",
+          "title": "Plans and edge cases",
+          "boards": [
+            {
+              "id": "Org-Basic",
+              "title": "3.1 Basic: blurred combined view",
+              "w": 1440,
+              "h": 1100,
+              "fill": true
+            },
+            {
+              "id": "Org-Not-Org",
+              "title": "3.2 Not an AWS Organization",
+              "w": 1440,
+              "h": 900,
+              "fill": true
+            }
+          ]
+        },
+        {
+          "id": "org-row-3",
+          "title": "First time and results",
+          "boards": [
+            {
+              "id": "Org-First",
+              "title": "4.1 Found members, none onboarded yet",
+              "w": 1440,
+              "h": 1000,
+              "fill": true
+            },
+            {
+              "id": "Org-Done",
+              "title": "4.2 Accounts onboarded",
+              "w": 1440,
+              "h": 900,
+              "fill": true
+            },
+            {
+              "id": "Org-Partial",
+              "title": "4.3 Onboarding several, one failed",
+              "w": 1440,
+              "h": 900,
+              "fill": true
+            },
+            {
+              "id": "Org-No-Results",
+              "title": "4.4 Search, no results",
+              "w": 1440,
+              "h": 900,
+              "fill": true
+            }
+          ]
+        }
+      ],
+      "notes": [
+        "How Organization works\n\n• Only the Root Admin of a payer account sees this page. Other roles don’t see it in the sidebar, and the sidebar on every screen follows this.\n• Collaborator plan has no Organization: it isn’t in the sidebar at all (confirmed).\n• Cost for every member comes from the payer, so it shows without onboarding.\n• Onboarding a member adds advanced security, inventory and reliability for it (and Tevi Insights on Premium).\n• Member accounts show here on their own once the organization is onboarded. No IDs to type: the admin sees each member’s plan and onboards it (confirmed).\n• Many at once: select members and onboard them with one CloudFormation StackSet (1.2, 1.3). This page follows each stack (1.4) and shows why one failed (2.2).\n• Each member keeps its own plan. The payer sees it here but can’t change it.\n• Offboard stops Tevico reading that account. Collected data stays, and people keep their access (2.3). Offboarding stays (confirmed).\n• Basic: the combined organization view is shown with the account’s own numbers blurred (3.1).\n• Accounts that aren’t an AWS Organization still see Organization in the sidebar, and it opens the explanation screen (3.2) (confirmed).\n• Selecting several rows shows a white floating bar at the bottom (1.2), like Command Center. It is the standard for bulk actions on later pages. Notices (toasts) and alerts that need a decision show as white cards in the top-right corner with a close button, also like Command Center. Alerts put their actions at the bottom right.\n• A member that’s already onboarded opens a side panel with its live summary and links into each area (2.4). First visit shows what Tevico found and offers to onboard all (4.1)."
+      ]
+    },
+    {
+      "id": "page-wa",
+      "name": "Well-Architected",
+      "flows": [
+        {
+          "id": "wa-row-0",
+          "title": "Workloads, kept reviewed",
+          "boards": [
+            {
+              "id": "WA-List",
+              "title": "1.1 Workloads (Premium)",
+              "w": 1440,
+              "h": 1000,
+              "fill": true
+            },
+            {
+              "id": "WA-List-Menu",
+              "title": "1.2 Row menu: view, clone, delete",
+              "w": 1440,
+              "h": 1000,
+              "fill": true
+            },
+            {
+              "id": "WA-Clone",
+              "title": "1.3 Clone workload",
+              "w": 1440,
+              "h": 1000,
+              "fill": true
+            },
+            {
+              "id": "WA-Delete",
+              "title": "1.4 Delete workload",
+              "w": 1440,
+              "h": 1000,
+              "fill": true
+            }
+          ]
+        },
+        {
+          "id": "wa-row-1",
+          "title": "States",
+          "boards": [
+            {
+              "id": "WA-SecHub",
+              "title": "1.5 Security Hub off in a region",
+              "w": 1440,
+              "h": 1000,
+              "fill": true
+            },
+            {
+              "id": "WA-Empty",
+              "title": "1.6 No workloads yet",
+              "w": 1440,
+              "h": 900,
+              "fill": true
+            },
+            {
+              "id": "WA-Regions",
+              "title": "1.7 Regions: one paused",
+              "w": 1440,
+              "h": 1000,
+              "fill": true
+            }
+          ]
+        },
+        {
+          "id": "wa-row-2",
+          "title": "Create a workload",
+          "boards": [
+            {
+              "id": "WA-New",
+              "title": "2.1 Primary details",
+              "w": 1440,
+              "h": 1000,
+              "fill": true
+            },
+            {
+              "id": "WA-New-Diagrams",
+              "title": "2.2 Visual collaboration",
+              "w": 1440,
+              "h": 1000,
+              "fill": true
+            },
+            {
+              "id": "WA-New-Blueprint",
+              "title": "2.3 Select blueprint and pillar priority",
+              "w": 1440,
+              "h": 1000,
+              "fill": true
+            }
+          ]
+        },
+        {
+          "id": "wa-row-3",
+          "title": "Review",
+          "boards": [
+            {
+              "id": "WA-Review",
+              "title": "3.1 Answer a question, with observations",
+              "w": 1440,
+              "h": 1100,
+              "fill": true
+            },
+            {
+              "id": "WA-Summary",
+              "title": "3.2 Workload summary",
+              "w": 1440,
+              "h": 1400,
+              "fill": true
+            }
+          ]
+        },
+        {
+          "id": "wa-row-4",
+          "title": "After the review",
+          "boards": [
+            {
+              "id": "WA-Workload",
+              "title": "4.1 New observations since review",
+              "w": 1440,
+              "h": 900,
+              "fill": true
+            },
+            {
+              "id": "WA-Recheck",
+              "title": "4.2 Re-check answers",
+              "w": 1440,
+              "h": 1100,
+              "fill": true
+            },
+            {
+              "id": "WA-Plan",
+              "title": "4.3 Remediation by pillar",
+              "w": 1440,
+              "h": 900,
+              "fill": true
+            },
+            {
+              "id": "WA-Remediate",
+              "title": "4.4 Remediate a question",
+              "w": 1440,
+              "h": 1000,
+              "fill": true
+            },
+            {
+              "id": "WA-SA",
+              "title": "4.5 Approval requested",
+              "w": 1440,
+              "h": 900,
+              "fill": true
+            },
+            {
+              "id": "WA-Plan-NoSA",
+              "title": "4.6 No architect assigned",
+              "w": 1440,
+              "h": 900,
+              "fill": true
+            }
+          ]
+        },
+        {
+          "id": "wa-row-5",
+          "title": "Plans and roles",
+          "boards": [
+            {
+              "id": "WA-Basic",
+              "title": "5.1 Basic",
+              "w": 1440,
+              "h": 1000,
+              "fill": true
+            },
+            {
+              "id": "WA-Review-Basic",
+              "title": "5.2 Review on Basic",
+              "w": 1440,
+              "h": 1100,
+              "fill": true
+            },
+            {
+              "id": "WA-Collab",
+              "title": "5.3 Collaborator",
+              "w": 1440,
+              "h": 900,
+              "fill": true
+            },
+            {
+              "id": "WA-Viewer",
+              "title": "5.4 Other admins: view only",
+              "w": 1440,
+              "h": 1000,
+              "fill": true
+            },
+            {
+              "id": "WA-New-Blueprint-Basic",
+              "title": "5.5 Select blueprint on Basic",
+              "w": 1440,
+              "h": 1000,
+              "fill": true
+            },
+            {
+              "id": "WA-Teammate",
+              "title": "5.6 Well-Architected Teammate: full access here",
+              "w": 1440,
+              "h": 1000,
+              "fill": true
+            }
+          ]
+        },
+        {
+          "id": "wa-row-tools",
+          "title": "Workload tools (right side)",
+          "boards": [
+            {
+              "id": "WA-Tool-Infra",
+              "title": "6.1 Infrastructure diagram",
+              "w": 1440,
+              "h": 900,
+              "fill": true
+            },
+            {
+              "id": "WA-Tool-App",
+              "title": "6.2 Application diagram (none yet)",
+              "w": 1440,
+              "h": 900,
+              "fill": true
+            },
+            {
+              "id": "WA-Tool-Bookmarks",
+              "title": "6.3 Bookmarked best practices",
+              "w": 1440,
+              "h": 900,
+              "fill": true
+            },
+            {
+              "id": "WA-Tool-Comments",
+              "title": "6.4 Comments with your architect",
+              "w": 1440,
+              "h": 900,
+              "fill": true
+            },
+            {
+              "id": "WA-Tool-Guide",
+              "title": "6.5 Well-Architected guide",
+              "w": 1440,
+              "h": 900,
+              "fill": true
+            },
+            {
+              "id": "WA-Tool-Contact",
+              "title": "6.6 Contact your architect",
+              "w": 1440,
+              "h": 900,
+              "fill": true
+            },
+            {
+              "id": "WA-Tool-Feedback",
+              "title": "6.7 Feedback",
+              "w": 1440,
+              "h": 900,
+              "fill": true
+            }
+          ]
+        }
+      ],
+      "notes": [
+        "How Well-Architected works (checked against qa.tevi.co)\n\n• Main message: “Every workload, kept reviewed”. Replaces “For the very first time!” (confirmed).\n• Same flow as today: Creation, Review, Remediation. Stage shows on every workload.\n• Create workload has the same 3 steps as QA: Primary details (name, description, review owner, invite people, environment, regions, account ID, tags); Visual collaboration (infrastructure and application diagrams: draw in a tool like Miro, upload, or share a link); Select blueprint (search, filter by plan, view a blueprint) plus pillar priority (2.1 to 2.3). Seen in QA.\n• The WAFR blueprint covers 3 pillars: Security, Reliability, Cost Optimization, 31 questions, grouped by area (Identity and access, Detection…). Seen in QA.\n• People answer every question themselves (confirmed). Each best practice shows observations Tevico auto-discovered through Security Hub, plus improvement plans and reference links. Seen in QA.\n• New idea: auto-discovery keeps running after the review. An observation found after the review date shows as “New since review” and only that answer needs a re-check (4.1, 4.2).\n• The header shows what Tevico is watching: workloads, accounts, regions and last check. Several regions show as “3 regions”; opening it lists each region with Watching or Paused and a Turn on action (1.7).\n• Auto-discovery needs Security Hub per region; when it’s off, the page says which region and offers to turn it on (1.2). Seen in QA as a pop-up.\n• Each workload has a Solutions Architect (Tevico, a named person, or Unassigned). Their approval is needed before remediation is submitted. Without one, remediation can’t be submitted; the page offers to ask Comprinno to assign one (4.6, confirmed).\n• High risks fixed vs the remediation target (e.g. 16/26, 61%). Target value and question counts stay as they are in the platform (confirmed).\n• People mark a high risk fixed. If an observation is still found, Tevico shows a warning and a suggestion on how to fix it; it doesn’t fix anything itself (4.4, confirmed).\n• Visual collaboration can be skipped (confirmed).\n• Workload list keeps what QA has: last updated, Creation stage for drafts, pagination, and a row menu with View, Clone and Delete (1.2 to 1.4). Seen in QA.\n• Workload summary keeps: clone, delete and add-people icons; high-risk summary with View details; comparative study chart; lens picker on the lens summary; improvement plans with filters; report downloads (3.2). Seen in QA.\n• Workload pages keep the right-side tool column. From its icons it looks like: infrastructure diagram, application diagram, bookmarks, comments with the architect, guide, contact the architect, feedback. Labels inferred from icons, to confirm. Hover shows the name (3.2); click opens a side panel next to the column, and the icon stays dark while it’s open (6.1 to 6.7): diagram preview with source and Open in Miro; add a diagram if it was skipped; bookmarks with Go to it; comments thread with the architect, linked to a question; short guide; architect card with reply time and call slots; quick feedback.\n• Each best practice can be bookmarked. In remediation, an unmet best practice has a switch, shown here as Fixed / Not fixed, and the page can show all questions or high risks only (4.4). Switch meaning to confirm.\n• Blueprint step has grid and list views (2.3). Seen in QA. Blueprints a plan can’t use show there with a lock and “Upgrade to use it” (5.5). No separate Blueprints section on the workload list.\n• Root Admin and Well-Architected Teammate have the same full access in Well-Architected: create, review, remediate, clone, delete (5.6, confirmed). Teammates see nothing else in Tevico. Every other admin role can only view (5.4).\n• Tevi Insights explains the observations next to a question; it never picks the answer. Premium.\n• To confirm: the right-side tool labels; what the best-practice switch does (shown as Fixed / Not fixed); blueprint split by plan (assumed: Collaborator KYA, Basic KYA + SSB, Premium all).\n• Dropped from today’s page: the hero banner and the Tevico-wide numbers (4.4K+ improvements…)."
+      ]
+    },
+    {
+      "id": "page-sec",
+      "name": "Security",
+      "flows": [
+        {
+          "id": "sec-row-0",
+          "title": "Security overview",
+          "boards": [
+            {
+              "id": "Sec-Overview",
+              "title": "1.1 Security (Premium)",
+              "w": 1440,
+              "h": 3110,
+              "fill": true
+            },
+            {
+              "id": "Sec-Clear",
+              "title": "1.2 Nothing urgent",
+              "w": 1440,
+              "h": 1340,
+              "fill": true
+            },
+            {
+              "id": "Sec-Reorder",
+              "title": "1.3 Dragging a section",
+              "w": 1440,
+              "h": 1430,
+              "fill": true
+            },
+            {
+              "id": "Sec-Score",
+              "title": "1.4 Option: with security score",
+              "w": 1440,
+              "h": 3290,
+              "fill": true
+            }
+          ]
+        },
+        {
+          "id": "sec-row-1",
+          "title": "Plans",
+          "boards": [
+            {
+              "id": "Sec-Basic",
+              "title": "2.1 Basic",
+              "w": 1440,
+              "h": 3360,
+              "fill": true
+            },
+            {
+              "id": "Sec-Collab",
+              "title": "2.2 Collaborator",
+              "w": 1440,
+              "h": 900,
+              "fill": true
+            }
+          ]
+        }
+      ],
+      "notes": [
+        "How Security works (checked against qa.tevi.co)\n\n• Same 8 sections as today: Assessment, GuardDuty, AI Workloads, WAF Analysis, Access Summary, Access Analyzer, Code Scan Analysis, IAM Identity Center. Each keeps its link to the detail page.\n• New: “Needs attention” at the top is a compact strip: the 3 most urgent problems from every section, one line each with source, resource and one action, plus “Show all” (confirmed direction; kept small so the sections stay in view).\n• Tevi Insights adds what changed since yesterday in the strip’s header line (Premium).\n• When nothing is critical or high, the top says so (1.2).\n• Section order: drag in the side list; Tevico remembers each person’s order (1.3, confirmed). The side list also jumps to a section and shows its headline number.\n• Assessment: Standard or Advanced report, checks, findings, passed vs failed, posture over time, failed by severity. Seen in QA.\n• GuardDuty: results are saved for an hour to keep AWS costs down, so the page says when it last checked, with Re-check now.\n• WAF and IAM Identity Center keep their set-up and auto-detect states. Code Scan keeps the Checkov upload steps, folded under the latest score.\n• Basic has no Advanced Security Assessment (confirmed). Its Assessment shows the Standard report from Security Hub: controls checked, failed by severity, and pass rate per standard (CIS, AWS FSBP, NIST, PCI DSS). Advanced appears only as a blurred preview with the number of extra issues it found.\n• Basic also gets GuardDuty for the last 24 hours and Access Summary. AI Workloads, WAF, Access Analyzer, Code Scan and IAM Identity Center show as blurred previews with Premium labels (2.1, confirmed).\n• Collaborator: no AWS account, so the page asks them to connect one (2.2).\n• 1.4 is an option to compare with 1.1: a score strip above Needs attention with the security score (71 of 173 checks pass, so 41/100) and its weekly change, failed checks by severity, and where issues come from. Each source links to its section. Pick 1.1 or 1.4.\n• Next: detail pages, one at a time (detailed report, GuardDuty findings, access keys, S3 access, guardrails)."
+      ]
+    }
+  ]
+}

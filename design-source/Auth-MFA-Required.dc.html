@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Two-step verification required</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap">
+<style>
+body{margin:0}
+a{color:#27272a}a:hover{color:#18181b}
+</style>
+</helmet>
+<div style="box-sizing: border-box; min-height: 900px; width: 100%; background: #fafafa; color: #27272a; font-family: Inter, system-ui, sans-serif; display: flex; position: relative">
+<nav aria-hidden="true" style="width: 56px; padding: 12px 0; display: flex; flex-direction: column; align-items: center; gap: 8px; border-right: 1px solid #e4e4e7; background: #ffffff"><div style="width: 32px; height: 32px; border-radius: 10px; background: #f4f4f5"></div><div style="width: 32px; height: 32px; border-radius: 10px; background: #d4d4d8"></div><div style="width: 32px; height: 32px; border-radius: 10px; background: #f4f4f5"></div><div style="width: 32px; height: 32px; border-radius: 10px; background: #f4f4f5"></div><div style="width: 32px; height: 32px; border-radius: 10px; background: #f4f4f5"></div></nav>
+<div aria-hidden="true" style="flex: 1; padding: 32px; display: flex; flex-direction: column; gap: 24px"><div style="width: 180px; height: 24px; border-radius: 6px; background: #f4f4f5"></div><div style="display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 24px"><div style="height: 120px; border-radius: 16px; background: #ffffff; border: 1px solid #e4e4e7"></div><div style="height: 120px; border-radius: 16px; background: #ffffff; border: 1px solid #e4e4e7"></div><div style="height: 120px; border-radius: 16px; background: #ffffff; border: 1px solid #e4e4e7"></div><div style="height: 260px; border-radius: 16px; background: #ffffff; border: 1px solid #e4e4e7"></div><div style="height: 260px; border-radius: 16px; background: #ffffff; border: 1px solid #e4e4e7"></div><div style="height: 260px; border-radius: 16px; background: #ffffff; border: 1px solid #e4e4e7"></div></div></div>
+<div style="position: absolute; inset: 0; background: rgba(24, 24, 27, 0.4); display: flex; align-items: center; justify-content: center; padding: 24px">
+<div role="dialog" aria-modal="true" style="width: 100%; max-width: 440px; box-sizing: border-box; padding: 24px; border-radius: 14px; background: #ffffff; border: 1px solid #e4e4e7; box-shadow: 0 8px 24px rgba(0, 0, 0, 0.12); display: flex; flex-direction: column; gap: 16px"><div style="display: flex; gap: 12px; align-items: flex-start"><div style="width: 40px; height: 40px; flex: none; border-radius: 10px; background: #f4f4f5; display: flex; align-items: center; justify-content: center"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" style="flex: none; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/><path d="M9 12l2 2 4-4"/></svg></div><div style="display: flex; flex-direction: column; gap: 4px"><h2 style="margin: 0; font-size: 16px; line-height: 24px; font-weight: 600">Two-step verification is required</h2><p style="margin: 0; font-size: 14px; line-height: 20px; color: #52525b">Tevico Organization (61041) asks everyone who opens it to use two-step verification. Set it up to continue to that account.</p></div></div><div style="display: flex; justify-content: flex-end; gap: 8px; padding-top: 8px"><a href="#" style="box-sizing: border-box; display: inline-flex; align-items: center; justify-content: center; gap: 8px; height: 32px; padding: 0 12px; border-radius: 8px; font-size: 12px; line-height: 16px; font-weight: 500; text-decoration: none; cursor: pointer; background: transparent; color: #27272a; border: 1px solid transparent"><span>Stay in my account</span></a><a href="Auth-MFA-Verify-Email.dc.html" style="box-sizing: border-box; display: inline-flex; align-items: center; justify-content: center; gap: 8px; height: 32px; padding: 0 12px; border-radius: 8px; font-size: 12px; line-height: 16px; font-weight: 500; text-decoration: none; cursor: pointer; background: #18181b; color: #fafafa; border: 1px solid #18181b"><span>Set up now</span></a></div></div></div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":900}}'>
+class Component extends DCLogic {
+renderVals() {
+return {};
+}
+}
+</script>
+</body>
+</html>
