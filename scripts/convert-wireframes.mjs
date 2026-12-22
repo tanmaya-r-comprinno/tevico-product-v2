@@ -39,6 +39,10 @@ function convert(file) {
       ? `href="/wireframes/${name}" target="_top"`
       : `href="#" data-missing="${name}"`,
   );
+  // Wireframes only: fields can't take input, and nothing looks like a live password form.
+  body = body.replace(/type="password"/g, 'type="text"');
+  body = body.replace(/<(input|textarea|select)\b/g, '<$1 disabled autocomplete="off"');
+  body = body.replace(/<form\b/g, '<form onsubmit="return false"');
   // Plain "#" links shouldn't jump the iframe to top.
   body = body.replace(/href="#"(?! data-missing)/g, 'href="#" onclick="return false"');
   return `<!doctype html>
@@ -46,10 +50,12 @@ function convert(file) {
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
 <title>${title}</title>
 ${helmet.trim()}
 </head>
 <body>
+<div role="note" style="position:sticky;top:0;z-index:2147483647;background:#fef3c7;color:#78350f;border-bottom:1px solid #f59e0b;font:600 12px/16px system-ui,sans-serif;padding:6px 12px;text-align:center">WIREFRAME MOCKUP · design prototype only, not a real Tevico page · do not enter any real information</div>
 ${body}
 </body>
 </html>
