@@ -13,7 +13,6 @@ export const metadata: Metadata = {
   title: "Tevico v2 — Wireframes",
   description: "Low-fidelity agentic UI for Tevico",
   robots: { index: false, follow: false },
-  verification: { google: "1zy-39oXX_e51WejDLIzGFT4Qkxyvgp3kBQC0ai3UEo" },
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {

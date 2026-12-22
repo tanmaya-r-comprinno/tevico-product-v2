@@ -2,6 +2,26 @@
   "title": "Tevico: access, roles and accounts",
   "pages": [
     {
+      "id": "page-features",
+      "name": "Feature listing",
+      "flows": [
+        {
+          "id": "_",
+          "title": "Feature listing",
+          "boards": [
+            {
+              "id": "Features",
+              "title": "Feature listing",
+              "w": 2056,
+              "h": 1797,
+              "fill": false
+            }
+          ]
+        }
+      ],
+      "notes": []
+    },
+    {
       "id": "page-auth",
       "name": "Login and sign-up",
       "flows": [

@@ -16,7 +16,7 @@ const pages = canvas.pages ?? [];
 const firstPage = pages[0]?.id;
 const stem = (f) => f.replace(/\.dc\.html$/, "");
 // Planning pages left out of the site.
-const HIDDEN_PAGES = new Set(["page-overview", "page-features", "page-timeline"]);
+const HIDDEN_PAGES = new Set(["page-overview", "page-timeline"]);
 const available = new Set(
   fs.readdirSync(src).filter(
     (f) =>
